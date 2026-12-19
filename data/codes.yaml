@@ -19,7 +19,7 @@
 - {code: 201, name: Created, photo: 6965356, focus: 0.6, caption: "A new masterpiece has been created. Clear space on the fridge.", alt: "A girl proudly holding up her owl painting"}
 - {code: 202, name: Accepted, photo: 5727956, caption: "Gift accepted. Thank-you note: pending indefinitely.", alt: "A girl gasping as her mother hides a wrapped gift behind her back"}
 - {code: 203, name: Non-Authoritative Information, photo: 3768164, caption: "\"Grandma says I can have cookies before dinner.\" Grandma is not in charge here.", alt: "A grandmother bringing cookies and cocoa to her granddaughter during homework"}
-- {code: 204, name: No Content, photo: 29202638, focus: 0.4, caption: "The box is open. It's just more packing paper.", alt: "A boy looking unimpressed while opening a cardboard box"}
+- {code: 204, name: No Content, photo: 29202638, focus: 0.75, caption: "The box is open. It's just more packing paper.", alt: "A boy looking unimpressed while opening a cardboard box"}
 - {code: 205, name: Reset Content, photo: 914253, caption: "Bath time. Every bit of dirt, paint and yogurt: reset.", alt: "A laughing baby clapping in a little white bathtub"}
 - {code: 206, name: Partial Content, photo: 28786988, focus: 0.45, caption: "Someone took one bite and put it back. Nobody knows who.", alt: "A stack of chocolate chip cookies with a bite taken out of the top one"}
 - {code: 207, name: Multi-Status, photo: 1652116, caption: "Two babies. One happy, one hungry, both reporting at full volume.", alt: "Twin babies in matching outfits sitting on the grass"}
@@ -46,7 +46,7 @@
 - {code: 405, name: Method Not Allowed, photo: 6966343, caption: "Painting is allowed. Painting the wall is not.", alt: "Two children painting on a big white wall"}
 - {code: 406, name: Not Acceptable, photo: 6969705, caption: "Vegetables: not acceptable. Same vegetables, cut into dinosaurs: maybe.", alt: "A boy making a face at his plate of vegetables"}
 - {code: 407, name: Proxy Authentication Required, photo: 8055126, caption: "The field-trip form needs a grown-up's signature. Due this morning.", alt: "A father helping his daughter with homework at the kitchen table"}
-- {code: 408, name: Request Timeout, photo: 6970506, caption: "Time-out. Five minutes. Feel free to think about what you did.", alt: "A young child standing with his face in the corner for a time-out"}
+- {code: 408, name: Request Timeout, photo: 6970506, focus: 0.45, caption: "Time-out. Five minutes. Feel free to think about what you did.", alt: "A young child standing with his face in the corner for a time-out"}
 - {code: 409, name: Conflict, photo: 4140308, caption: "Two kids. One teddy bear. Zero chance of a peaceful resolution.", alt: "Two brothers pulling a teddy bear in opposite directions"}
 - {code: 410, name: Gone, photo: 5961566, caption: "There was a birthday cake. It's gone now. Most of it is on the baby.", alt: "A baby covered in frosting at a cake smash"}
 - {code: 411, name: Length Required, photo: 8188741, caption: "Must be this tall to ride the big roller coaster. Measuring again.", alt: "A father measuring his son's height against a wall"}
