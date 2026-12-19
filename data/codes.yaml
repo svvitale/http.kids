@@ -1,0 +1,73 @@
+# One entry per HTTP status code (every code in the IANA registry, plus 418).
+#
+#   caption  The joke. Shown on the page and as the Slack/social description.
+#   photo    Pexels photo ID (https://www.pexels.com/photo/<id>/). Free to use
+#            under the Pexels license; no attribution required, but we link it anyway.
+#   focus    Optional. Vertical crop anchor from 0.0 (top) to 1.0 (bottom) used
+#            when cutting the photo down to 1200x630. Defaults: 0.5 for landscape
+#            photos, 0.3 for portrait photos (faces tend to be in the top third).
+#   alt      Short description of the photo for screen readers.
+
+- {code: 100, name: Continue, photo: 37119587, caption: "Training wheels are off. Keep pedaling!", alt: "A young boy riding a bike with training wheels in a park"}
+- {code: 101, name: Switching Protocols, photo: 6274774, caption: "Bottle to sippy cup. Negotiations are ongoing.", alt: "A toddler in pajamas reaching for a sippy cup"}
+- {code: 102, name: Processing, photo: 20036565, caption: "He's choosing between the red cup and the blue cup. Please hold.", alt: "A boy with his hands on his cheeks, deep in thought"}
+- {code: 103, name: Early Hints, photo: 9189193, caption: "Yawning at 6:45 p.m. Bedtime is coming.", alt: "A baby yawning on a couch"}
+- {code: 200, name: OK, photo: 6970101, caption: "They ate the broccoli. Nobody move.", alt: "A child biting into a piece of broccoli"}
+- {code: 201, name: Created, photo: 6965356, caption: "A new masterpiece for the fridge.", alt: "A girl proudly holding up her owl painting"}
+- {code: 202, name: Accepted, photo: 4046082, caption: "\"Yes, I'll clean my room.\" (The room has not been cleaned.)", alt: "A messy kids' room with papers and toys everywhere"}
+- {code: 203, name: Non-Authoritative Information, photo: 3768164, caption: "Grandma says it's fine.", alt: "A grandmother bringing cookies and cocoa to her granddaughter during homework"}
+- {code: 204, name: No Content, photo: 5243415, caption: "\"How was school?\" \"Fine.\"", alt: "A teenager scrolling on his phone"}
+- {code: 205, name: Reset Content, photo: 914253, caption: "Bath time. Everybody starts fresh.", alt: "A laughing baby clapping in a little white bathtub"}
+- {code: 206, name: Partial Content, photo: 7114131, caption: "Ate the cookie. Left the vegetables.", alt: "A boy on a sofa eating cookies"}
+- {code: 207, name: Multi-Status, photo: 1652116, caption: "Twins: one is fine, one is absolutely not fine.", alt: "Twin babies in matching outfits sitting on the grass"}
+- {code: 208, name: Already Reported, photo: 7901036, caption: "Yes, you told me about the dinosaur. Four times.", alt: "A boy playing with toy dinosaurs"}
+- {code: 226, name: IM Used, photo: 20877318, caption: "Hand-me-downs, slightly modified.", alt: "A small boy in a very oversized jacket"}
+- {code: 300, name: Multiple Choices, photo: 3985066, caption: "The cereal aisle.", alt: "A family shopping in a supermarket aisle"}
+- {code: 301, name: Moved Permanently, photo: 15961901, caption: "The baby sleeps in your bed now.", alt: "A baby lying in bed between two parents"}
+- {code: 302, name: Found, photo: 4934148, caption: "Hide-and-seek champion. Found in 4 seconds.", alt: "A smiling child peeking out of a wardrobe"}
+- {code: 303, name: See Other, photo: 8763024, caption: "Go ask your father.", alt: "A father talking with his kids over breakfast"}
+- {code: 304, name: Not Modified, photo: 8035924, caption: "Same pajamas. Third day.", alt: "A boy lounging on a couch in pajamas"}
+- {code: 305, name: Use Proxy, photo: 12659334, caption: "Sent the little sibling to ask for cookies.", alt: "Two children whispering secrets"}
+- {code: 306, name: (Unused), photo: 3905725, caption: "The expensive toy. The kid prefers the box.", alt: "A small child sitting happily inside a cardboard box"}
+- {code: 307, name: Temporary Redirect, photo: 2253883, caption: "Not now. Go play outside for a bit.", alt: "A boy running through a backyard sprinkler"}
+- {code: 308, name: Permanent Redirect, photo: 4569856, caption: "Moving day. New address, same chaos.", alt: "A family playing among moving boxes"}
+- {code: 400, name: Bad Request, photo: 5292679, caption: "\"Can we get a pony?\"", alt: "A vintage-style photo of a girl riding a pony"}
+- {code: 401, name: Unauthorized, photo: 35450924, caption: "Parents' room. 3 a.m. Please knock.", alt: "A child opening a door in a dim room at night"}
+- {code: 402, name: Payment Required, photo: 12955547, caption: "The tooth fairy has raised her rates.", alt: "A smiling boy putting coins in a piggy bank"}
+- {code: 403, name: Forbidden, photo: 4720369, caption: "The chocolate jar was off-limits. The evidence suggests otherwise.", alt: "A grinning boy with chocolate on his shirt holding a jar of chocolate spread"}
+- {code: 404, name: Not Found, photo: 3887648, caption: "Has anyone seen the kid? (Check under the blanket.)", alt: "A giggling girl hiding under a white blanket"}
+- {code: 405, name: Method Not Allowed, photo: 6966343, caption: "Paint goes on paper, not on the walls.", alt: "Two children painting on a big white wall"}
+- {code: 406, name: Not Acceptable, photo: 6969705, caption: "You cut it into squares. I wanted triangles.", alt: "A boy making a face at his plate of vegetables"}
+- {code: 407, name: Proxy Authentication Required, photo: 8055126, caption: "This permission slip needs a grown-up's signature.", alt: "A father helping his daughter with homework at the kitchen table"}
+- {code: 408, name: Request Timeout, photo: 4740567, caption: "Five more minutes!", alt: "A little girl smiling under the covers on a sunny morning"}
+- {code: 409, name: Conflict, photo: 4140308, caption: "Two kids. One teddy bear.", alt: "Two brothers pulling a teddy bear in opposite directions"}
+- {code: 410, name: Gone, photo: 5961566, caption: "The birthday cake.", alt: "A baby covered in frosting at a cake smash"}
+- {code: 411, name: Length Required, photo: 8188741, caption: "You must be this tall to ride.", alt: "A father measuring his son's height against a wall"}
+- {code: 412, name: Precondition Failed, photo: 4908723, caption: "Ice cream? Did you finish your dinner?", alt: "Two kids sharing an ice cream cone"}
+- {code: 413, name: Content Too Large, photo: 13198525, caption: "First day of school. The backpack weighs more than he does.", alt: "A young boy standing with his school backpack"}
+- {code: 414, name: URI Too Long, photo: 6140208, caption: "The holiday wish list. Page six.", alt: "A girl writing a long letter to Santa"}
+- {code: 415, name: Unsupported Media Type, photo: 7984381, caption: "Pureed peas: rejected.", alt: "A father spoon-feeding his unhappy toddler"}
+- {code: 416, name: Range Not Satisfiable, photo: 5082961, caption: "The snacks are juuust out of reach.", alt: "A toddler reaching out from a high chair"}
+- {code: 417, name: Expectation Failed, photo: 7322370, caption: "The family photo where everyone smiles nicely.", alt: "Grandfather, father and son making silly faces in picture frames"}
+- {code: 418, name: "I'm a Teapot", photo: 4484794, caption: "Tea is served. Please compliment the chef.", alt: "A girl hosting a pretend tea party at her toy kitchen"}
+- {code: 421, name: Misdirected Request, photo: 6338478, caption: "Mom said no, so she asked Dad.", alt: "A father holding his happy daughter in the kitchen"}
+- {code: 422, name: Unprocessable Content, photo: 5303550, caption: "Tonight's math homework.", alt: "A boy at his desk doing homework"}
+- {code: 423, name: Locked, photo: 5951636, caption: "Blanket fort. Password required.", alt: "Two kids with a flashlight inside a blanket fort"}
+- {code: 424, name: Failed Dependency, photo: 6223620, caption: "Skipped the nap. The whole evening is canceled.", alt: "A small child sitting on the floor, crying"}
+- {code: 425, name: Too Early, photo: 4908572, caption: "It's 5:12 a.m. and they're ready to play.", alt: "Two kids jumping on a bed"}
+- {code: 426, name: Upgrade Required, photo: 12955703, caption: "Outgrew the shoes. Again.", alt: "A close-up of a child's colorful sneakers on the grass"}
+- {code: 428, name: Precondition Required, photo: 8301238, caption: "Shoes on before we go outside.", alt: "An adult helping a child tie her sneakers"}
+- {code: 429, name: Too Many Requests, photo: 13222071, caption: "Why? Why? But why? Why?", alt: "A boy making a funny face"}
+- {code: 431, name: Request Header Fields Too Large, photo: 3887644, caption: "Bed head.", alt: "A smiling red-haired child snuggled in white bedding"}
+- {code: 451, name: Unavailable For Legal Reasons, photo: 7693605, caption: "Sorry, that show is for grown-ups.", alt: "Two kids and their dog watching TV on the couch"}
+- {code: 500, name: Internal Server Error, photo: 4868633, caption: "Meltdown. Cause unknown.", alt: "A young child crying in the living room"}
+- {code: 501, name: Not Implemented, photo: 3890173, caption: "The chore chart.", alt: "A man and a boy resting on sofas next to an abandoned vacuum"}
+- {code: 502, name: Bad Gateway, photo: 4356989, caption: "Baby monitor: buffering...", alt: "A phone showing a baby monitor feed of a sleeping baby"}
+- {code: 503, name: Service Unavailable, photo: 7983204, caption: "Parent asleep on the couch. Try again later.", alt: "A father and daughter asleep on a colorful couch"}
+- {code: 504, name: Gateway Timeout, photo: 29640287, caption: "The school bus. Any minute now.", alt: "Kids boarding a yellow school bus in the snow"}
+- {code: 505, name: HTTP Version Not Supported, photo: 6698326, caption: "\"Dad, what's a cassette?\"", alt: "Hands passing a cassette tape next to a red tape player"}
+- {code: 506, name: Variant Also Negotiates, photo: 10653666, caption: "They negotiated bedtime. Somehow you lost.", alt: "Two girls making a pinky promise"}
+- {code: 507, name: Insufficient Storage, photo: 7055945, caption: "The stuffed animal basket is full.", alt: "A woven basket overflowing with stuffed animals"}
+- {code: 508, name: Loop Detected, photo: 4473498, caption: "Are we there yet? Are we there yet? Are we there yet?", alt: "Two kids buckled into the back seat on a road trip"}
+- {code: 510, name: Not Extended, photo: 3933069, caption: "Bedtime will not be extended.", alt: "A little girl fast asleep on a white pillow"}
+- {code: 511, name: Network Authentication Required, photo: 4144040, caption: "\"What's the Wi-Fi password?\"", alt: "A girl on the sofa using a tablet"}
